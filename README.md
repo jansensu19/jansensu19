@@ -1,6 +1,7 @@
-# Hi there👋, Jansen Su here. 
+# Hi there👋, Jansen here. I am Front-End Developer Website ( Angular )
 - 👀 I’m interested in Website Development
-- 🌱 I’m currently learning Front-End Website Development
+- Proficient in Angular Framework
+- 🌱 I’m currently learning React
 - 📫 How to reach me - jansen.zix@gmail.com - <a href="https://linkedin.com/in/jansen-su-4a7471193" target="_blank">Jansen Su</a>
 - Highly Motivated to constantly develop my skill in Video Editing, Programming and Web Design.
   
