@@ -1,7 +1,7 @@
 # Hi there👋, Jansen here. I am Front-End Developer Website ( Angular )
 - 👀 I’m interested in Website Development
 - Proficient in Angular Framework
-- 🌱 I’m currently learning React
+- 🌱 Familiar with Reach Framework
 - 📫 How to reach me - jansen.zix@gmail.com - <a href="https://linkedin.com/in/jansen-su-4a7471193" target="_blank">Jansen Su</a>
 - Highly Motivated to constantly develop my skill in Video Editing, Programming and Web Design.
   
@@ -21,9 +21,9 @@
       <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
     <a href="https://tailwindcss.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a>
      <a href="https://aws.amazon.com/" target="_blank"> <img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/> </a>
-  <a href="https://www.typescriptlang.org/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Typescript_logo_2020.svg/768px-Typescript_logo_2020.svg.png?20221110153201" alt="TypeScript" width="40" height="40"/> </a>
-  <a href="#" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/195px-HTML5_logo_and_wordmark.svg.png" alt="HTML" width="40" height="40"/> </a>
-  <a href="#" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/180px-CSS3_logo_and_wordmark.svg.png" alt="CSS" width="40" height="40"/> </a>
+  <a href="https://www.typescriptlang.org/" target="_blank"> <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Typescript_logo_2020.svg/960px-Typescript_logo_2020.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="TypeScript" width="40" height="40"/> </a>
+  <a href="#" target="_blank" style="background: white"> <img src="https://www.w3.org/html/logo/downloads/HTML5_1Color_Black.png" alt="HTML" width="40" height="40"/> </a>
+  <a href="#" target="_blank"> <img src="https://t4.ftcdn.net/jpg/00/75/92/23/360_F_75922336_Jz2QgNOx7dnRea9ZI6yQTDtn1vHq5ejF.jpg" alt="CSS" width="40" height="40"/> </a>
   <a href="https://sass-lang.com/" target="_blank"> <img src="https://sass-lang.com/assets/img/logos/logo.svg" alt="Sass" width="40" height="40"/> </a>
 </p>
   
