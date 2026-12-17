@@ -1,7 +1,7 @@
 # Hi there👋, Jansen here. I am Front-End Developer Website ( Angular )
 - 👀 I’m interested in Website Development
-- Proficient in Angular Framework
-- 🌱 Familiar with Reach Framework
+- Proficient in Angular Framework, React Framework, NextJs Framework
+- 🌱 Learning how to be IT Support Specialist & Data Analyst.
 - 📫 How to reach me - jansen.zix@gmail.com - <a href="https://linkedin.com/in/jansen-su-4a7471193" target="_blank">Jansen Su</a>
 - Highly Motivated to constantly develop my skill in Video Editing, Programming and Web Design.
   
